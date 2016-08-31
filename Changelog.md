@@ -1,3 +1,12 @@
+1.0.1
+-----
+* Add tasks for groups management in CentOS
+* Add tasks for users management in CentOS
+* Add tasks for enabling sudo with or without password
+* Add yum-cron on system startup
+* Make separate tasks like groups and users to be conditionally included
+* Fix typos and code styling 
+
 1.0.0
 -----
 * Initial setup for Ansible
