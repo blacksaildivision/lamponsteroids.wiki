@@ -1,3 +1,8 @@
+1.0.2
+-----
+* Add tasks for securing SSH in CentOS
+* Fix typos and wrong tags in users and sudo tasks in CentOS role
+
 1.0.1
 -----
 * Add tasks for groups management in CentOS
