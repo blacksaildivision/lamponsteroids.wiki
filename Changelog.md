@@ -1,3 +1,9 @@
+1.0.3
+-----
+* Add role for NTP server. It includes system timezone configuration and Chrony NTP server configuration.
+* Add `kmod` packages to list of CentOS core packages
+* Update REAMDE file with information about SSH and NTP
+
 1.0.2
 -----
 * Add tasks for securing SSH in CentOS
