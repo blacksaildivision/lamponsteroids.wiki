@@ -1,3 +1,9 @@
+1.0.4
+-----
+* Disable weak SSH exchange keys and server keys
+* Disable unsafe ciphers and MACs
+* Turn off PAM-based authentication to fully disable password authentication
+
 1.0.3
 -----
 * **ntp** role added. It includes system timezone configuration and Chrony NTP server configuration.
