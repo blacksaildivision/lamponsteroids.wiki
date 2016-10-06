@@ -1,3 +1,7 @@
+1.0.6
+-----
+* Show list of packages removed with `yum autoremove`
+
 1.0.5
 -----
 * Make output of packages remaining for update more pretty
