@@ -1,3 +1,7 @@
+1.0.5
+-----
+* Make output of packages remaining for update more pretty
+
 1.0.4
 -----
 * Disable weak SSH exchange keys and server keys
