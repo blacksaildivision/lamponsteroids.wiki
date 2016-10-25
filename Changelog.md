@@ -1,3 +1,8 @@
+1.0.7
+-----
+* Add `iptables` tasks to `centos` role with secure ruleset
+* Fix issue with missing `libselinux-python` that prevented copying SSH key to the server
+
 1.0.6
 -----
 * Show list of packages removed with `yum autoremove`
