@@ -1,3 +1,9 @@
+1.0.8
+-----
+* Add `git` role
+* Fix issue with missing `libselinux-python` in `ntp` role
+* Fix issue with closed port 22 that prevents git pull from ssh repositories
+
 1.0.7
 -----
 * Add `iptables` tasks to `centos` role with secure ruleset
