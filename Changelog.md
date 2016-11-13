@@ -1,3 +1,8 @@
+1.0.9
+-----
+* Add `httpd` role
+* Fix typos in `git` role
+
 1.0.8
 -----
 * Add `git` role
