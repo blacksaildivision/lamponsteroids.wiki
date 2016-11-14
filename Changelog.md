@@ -1,3 +1,7 @@
+1.1.0
+-----
+* Add `datadog` role
+
 1.0.9
 -----
 * Add `httpd` role
