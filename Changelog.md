@@ -1,3 +1,7 @@
+1.1.2
+-----
+* Add script for disabling transaprent huge pages
+
 1.1.1
 -----
 * Add `nodejs` role
