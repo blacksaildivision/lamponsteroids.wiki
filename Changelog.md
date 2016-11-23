@@ -1,3 +1,8 @@
+1.1.3
+-----
+* Add `mysql` role
+* Fix incorrect variable names in `httpd` role
+
 1.1.2
 -----
 * Add script for disabling transaprent huge pages
