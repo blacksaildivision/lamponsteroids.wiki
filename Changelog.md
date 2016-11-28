@@ -1,3 +1,7 @@
+1.1.4
+-----
+* Add `awscli` role
+
 1.1.3
 -----
 * Add `mysql` role
