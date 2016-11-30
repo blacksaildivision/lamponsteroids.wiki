@@ -1,3 +1,9 @@
+1.1.5
+-----
+* Add option to setup permanent redirect in `httpd` role
+* Add option to turn off logging per VirtualHost in `httpd` role
+* Add option to disable creating `htdocs` directory per VirtualHost in `httpd` role
+
 1.1.4
 -----
 * Add `awscli` role
