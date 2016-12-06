@@ -1,3 +1,8 @@
+1.1.6
+-----
+* Add MySQLTuner tool
+* Add option to configure `skip_name_resolve` variable in MySQL
+
 1.1.5
 -----
 * Add option to setup permanent redirect in `httpd` role
