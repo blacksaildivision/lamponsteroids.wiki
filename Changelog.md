@@ -1,3 +1,7 @@
+1.1.7
+-----
+* Fix issue for not detecting autoremoved and list of updated packages
+
 1.1.6
 -----
 * Add MySQLTuner tool
