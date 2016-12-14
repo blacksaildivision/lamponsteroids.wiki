@@ -1,3 +1,9 @@
+1.1.8
+-----
+* Add `php` role
+* Fix wrong variable in `httpd` role
+* Fix typo in `httpd` role
+
 1.1.7
 -----
 * Fix issue for not detecting autoremoved and list of updated packages
