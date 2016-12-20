@@ -1,3 +1,8 @@
+1.1.9
+-----
+* Add `mongodb` role
+* Fix issue with task status always change in THP in `centos` role
+
 1.1.8
 -----
 * Add `php` role
