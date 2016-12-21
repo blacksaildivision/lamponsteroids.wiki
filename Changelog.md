@@ -1,3 +1,9 @@
+1.2.0
+-----
+* Update Apache HTTPD to `2.4.25`
+* Enable GZIP compression in `httpd` role with `mod_deflate`
+* Add `setenvif` module to list of modules enabled by default in `httpd` role
+
 1.1.9
 -----
 * Add `mongodb` role
