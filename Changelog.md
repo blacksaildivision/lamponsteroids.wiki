@@ -1,3 +1,8 @@
+1.2.1
+-----
+* Add missing `libselinux-python` library to all roles that are using Ansible template module
+* Add missing tags in `nodejs` role
+
 1.2.0
 -----
 * Update Apache HTTPD to `2.4.25`
