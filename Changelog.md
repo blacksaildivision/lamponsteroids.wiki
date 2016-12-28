@@ -1,3 +1,11 @@
+1.2.2
+-----
+* Add `letsencrypt` role
+* Fix wrong user in `awscli` role
+* Update packages after CentOS 7.3 release
+* Update GIT to `2.11.0` version
+* Update MySQL to `5.7.17` version
+
 1.2.1
 -----
 * Add missing `libselinux-python` library to all roles that are using Ansible template module
