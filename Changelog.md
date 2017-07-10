@@ -1,3 +1,9 @@
+1.2.3
+-----
+* Add logrotate support in `centos` role
+* Update packages list in `centos` role
+* Fix warning in `ntp` role
+
 1.2.2
 -----
 * Add `letsencrypt` role
