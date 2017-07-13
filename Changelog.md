@@ -1,3 +1,9 @@
+1.2.4
+-----
+* Fix issue with Perl-GIT in `git` role. With this version you need to login to your server, edit `/etc/yum.conf` file and remove `exclude=git*` line. It was added in previous versions, but now it's not longer necessary
+* Update git to `2.13.3` version
+* Fix name of nodejs repo file in `nodejs` role
+
 1.2.3
 -----
 * Add logrotate support in `centos` role
