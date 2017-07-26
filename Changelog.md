@@ -6,7 +6,7 @@
 * Add new redirects using `mod_alias` in `httpd` role
 * Fix getting real IP address when Apache httpd is running behind proxy like Varnish/Nginx
 * Add logrotate support for VirtualHosts in `httpd` role
-* Add option to return 403 status when server is called by IP address
+* Add option to return 403 status when server is called by IP address in `httpd` role
 
 1.2.4
 -----
