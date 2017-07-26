@@ -1,3 +1,13 @@
+1.2.5
+-----
+* Update Apache httpd to `2.4.27` and APR libraries to `1.6.*` versions
+* Configure SSL with HTTP/2 support in `httpd` role
+* Add Let's Encrypt integration to `httpd` role
+* Add new redirects using `mod_alias` in `httpd` role
+* Fix getting real IP address when Apache httpd is running behind proxy like Varnish/Nginx
+* Add logrotate support for VirtualHosts in `httpd` role
+* Add option to return 403 status when server is called by IP address
+
 1.2.4
 -----
 * Fix issue with Perl-GIT in `git` role. With this version you need to login to your server, edit `/etc/yum.conf` file and remove `exclude=git*` line. It was added in previous versions, but now it's not longer necessary
