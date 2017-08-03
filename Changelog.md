@@ -1,3 +1,13 @@
+1.2.6
+-----
+* Update Git to `2.13.4` version
+* Fix bug with PHP-FPM (`Primary script unknow`) in `httpd` role
+* Update nodejs to `8.2.1` version
+* Update MySQL to `5.7.19` version
+* Fix broken GPG key in `mysql` role
+* Add AWS config and credentials for root user in `awscli` role
+* Create backup system with upload to S3 in `mysql` role
+
 1.2.5
 -----
 * Update Apache httpd to `2.4.27` and APR libraries to `1.6.*` versions
