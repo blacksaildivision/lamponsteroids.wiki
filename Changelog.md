@@ -1,7 +1,7 @@
 1.2.6
 -----
 * Update Git to `2.13.4` version
-* Fix bug with PHP-FPM (`Primary script unknow`) in `httpd` role
+* Fix bug with PHP-FPM (`Primary script unknown`) in `httpd` role
 * Update nodejs to `8.2.1` version
 * Update MySQL to `5.7.19` version
 * Fix broken GPG key in `mysql` role
