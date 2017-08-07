@@ -1,3 +1,10 @@
+1.2.7
+-----
+* Update Git to `2.14.0` version
+* Update PHP to `7.1.8` version
+* Enable and configure OPcache in `php` role
+* Enable and configure realpath cache in `php` role
+
 1.2.6
 -----
 * Update Git to `2.13.4` version
