@@ -1,3 +1,11 @@
+1.2.8
+-----
+* Update Git to `2.14.1` version
+* Update NodeJs to `8.3.0` version
+* Update MongoDB to `3.4.7` version
+* Fix warning on MySQL backup script when removing files from empty directory
+* Add MongoDB backup script with push to S3
+
 1.2.7
 -----
 * Update Git to `2.14.0` version
