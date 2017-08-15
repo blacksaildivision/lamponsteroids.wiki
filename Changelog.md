@@ -1,3 +1,8 @@
+1.2.9
+-----
+* Add logrotate for php error log and slow log in `php` role
+* Add option to disable OPcache extension
+ 
 1.2.8
 -----
 * Update Git to `2.14.1` version
