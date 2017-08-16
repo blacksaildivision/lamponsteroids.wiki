@@ -1,3 +1,8 @@
+1.3.0
+-----
+* Add `openssl` role 
+* Use latest version of OpenSSL during compilation in following roles: `git`, `httpd`, `php`
+
 1.2.9
 -----
 * Add logrotate for php error log and slow log in `php` role
