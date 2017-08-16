@@ -3,6 +3,7 @@ This project helps maintain webserver by increasing security and installing late
 
 # What will be installed? 
 * CentOS updated to latest version **7.3** with security improvements
+* OpenSSL in latest version **1.1.0f**
 * Git in latest version **2.14.1**
 * Apache HTTPD in latest version **2.4.27** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
