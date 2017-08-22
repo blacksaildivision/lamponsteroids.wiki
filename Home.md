@@ -13,3 +13,4 @@ This project helps maintain webserver by increasing security and installing late
 * Datadog-agent in latest version
 * MongoDB in latest version **3.4.7** with backup system (possible integration with S3)
 * Let's encrypt in latest version
+* Nginx in latest version **1.13.4**
