@@ -1,3 +1,8 @@
+1.3.1
+-----
+* Add `nginx` role
+* Fix getting real IP in Apache when running behind nginx proxy
+
 1.3.0
 -----
 * Add `openssl` role 
