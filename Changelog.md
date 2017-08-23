@@ -1,3 +1,7 @@
+1.3.2
+-----
+* Add `redis` role
+
 1.3.1
 -----
 * Add `nginx` role
