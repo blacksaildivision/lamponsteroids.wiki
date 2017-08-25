@@ -1,3 +1,13 @@
+1.3.3
+-----
+* Add multiple integration in `datadog` role
+* Update `python-pip` to `python2-pip` in roles using that package
+* Update list of non critical packages in `centos` role
+* Add `mod_status` support to Apache httpd
+* Fix typos
+* Add `/status` and `/ping` for PHP-FPM
+* Create database user for DataDog in `mysql` and `mongodb` roles
+
 1.3.2
 -----
 * Add `redis` role
