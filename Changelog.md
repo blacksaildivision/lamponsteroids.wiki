@@ -1,3 +1,11 @@
+1.3.4
+-----
+* Update list of packages to update to match CentOS 7.4
+* README file for CentOS role
+* Change task order
+* Change user list variable from `- {...}` to `-...`
+* Fix deprecation note about Ansible `include` statement in CentOS role 
+
 1.3.3
 -----
 * Add multiple integration in `datadog` role
