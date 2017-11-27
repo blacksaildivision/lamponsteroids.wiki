@@ -1,3 +1,7 @@
+1.3.5
+-----
+* Fix deprecation note about `include` in ntp role
+
 1.3.4
 -----
 * Update list of packages to update to match CentOS 7.4
