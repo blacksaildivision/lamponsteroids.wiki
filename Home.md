@@ -2,7 +2,7 @@
 This project helps maintain webserver by increasing security and installing latest versions of popular software. It works only on CentOS system 7+. 
 
 # What will be installed? 
-* CentOS updated to latest version **7.4** with security improvements
+* CentOS **7.4** with security improvements
 * NTP with chrony
 * OpenSSL version **1.1.0g**
 * Git in latest version **2.14.1**
