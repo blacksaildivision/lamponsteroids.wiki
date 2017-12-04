@@ -1,3 +1,8 @@
+1.3.6
+-----
+* Update OpenSSL to 1.1.0g 
+* Fix deprecation note about `include` in openssl role
+
 1.3.5
 -----
 * Fix deprecation note about `include` in ntp role
