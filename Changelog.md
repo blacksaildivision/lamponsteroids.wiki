@@ -1,3 +1,12 @@
+1.3.7
+-----
+* Update git to 2.15.1
+* Change git installation path to `/usr/local/git`
+* Fix OpenSSL issue when compiling git
+* Fix deprecation note about `include` in git role
+* Add list of links with releases
+* Make sure that `openssldir` variable is set to the same version as `prefix` when compiling OpenSSL
+
 1.3.6
 -----
 * Update OpenSSL to 1.1.0g 
