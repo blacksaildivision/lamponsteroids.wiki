@@ -5,7 +5,7 @@ This project helps maintain webserver by increasing security and installing late
 * CentOS **7.4** with security improvements
 * NTP with chrony
 * OpenSSL version **1.1.0g**
-* Git in latest version **2.14.1**
+* Git version **2.15.1**
 * Apache HTTPD in latest version **2.4.27** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
 * AWS CLI command line tool in latest version
