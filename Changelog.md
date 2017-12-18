@@ -1,3 +1,11 @@
+1.3.8
+-----
+* Update Apache httpd to 2.4.29
+* Fix installation issues with Apache httpd (missing libraries)
+* Configure `mod_expires`
+* Fix deprecation note about `include` in httpd role
+* Add missing `mdadm` package for kernel when using CentOS with RAID in centos role
+
 1.3.7
 -----
 * Update git to 2.15.1
