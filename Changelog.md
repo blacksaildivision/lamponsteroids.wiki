@@ -1,3 +1,14 @@
+1.3.9
+-----
+* Update git to 2.16.3
+* Update Apache httpd to 2.4.33
+* Update PHP to 7.2.3
+* Add cronjob for updating composer 
+* Add XDebug PECL extension
+* Add jpeg,webp,png support to GD library
+* Use native OpenSSL libraries instead of custom one to prevent bug in PEAR installation
+* Remove default cache from HTTPD expires module 
+
 1.3.8
 -----
 * Update Apache httpd to 2.4.29
