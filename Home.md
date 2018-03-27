@@ -5,12 +5,12 @@ This project helps maintain webserver by increasing security and installing late
 * CentOS **7.4** with security improvements
 * NTP with chrony
 * OpenSSL version **1.1.0g**
-* Git version **2.15.1**
-* Apache HTTPD version **2.4.29** with SSL and HTTP/2 support
+* Git version **2.16.3**
+* Apache HTTPD version **2.4.33** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
 * AWS CLI command line tool in latest version
 * MySQL community server in latest version **5.7.19** with tuner script and backup system (possible integration with S3)
-* PHP in latest version **7.1.8** with OPcache, FPM, Redis and mongo support
+* PHP in latest version **7.2.3** with OPcache, FPM, Redis and mongo support
 * Datadog-agent in latest version
 * MongoDB in latest version **3.4.7** with backup system (possible integration with S3)
 * Let's encrypt in latest version
