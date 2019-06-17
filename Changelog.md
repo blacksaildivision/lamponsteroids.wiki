@@ -1,3 +1,8 @@
+1.4.0
+-----
+* Create new yum role to handle yum related tasks. It's now easier to manage packages
+* Remove yum related things from centos role
+
 1.3.9
 -----
 * Update git to 2.16.3
