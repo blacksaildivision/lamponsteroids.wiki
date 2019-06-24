@@ -1,3 +1,11 @@
+1.5.0
+-----
+* Create new users role for handling the user and groups related tasks
+* Remove users/groups related things from centos role
+* Fix bug when packages listed in yum role were not installed
+* Fix issue when libselinux-python packages required for proper Ansible execution was autoremoved in yum role
+* List updated packages in yum role update task
+
 1.4.0
 -----
 * Create new yum role to handle yum related tasks. It's now easier to manage packages
