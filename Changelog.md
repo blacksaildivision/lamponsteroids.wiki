@@ -1,3 +1,8 @@
+1.6.0
+-----
+* Create new ssh role for ssh hardening
+* Remove ssh related configuration from centos role
+
 1.5.0
 -----
 * Create new users role for handling the user and groups related tasks
