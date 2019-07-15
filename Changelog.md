@@ -1,3 +1,8 @@
+1.6.1
+-----
+* Simplify ntp role
+* Add `time.cloudflare.com` to list of NTP servers
+
 1.6.0
 -----
 * Create new ssh role for ssh hardening
