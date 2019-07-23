@@ -4,7 +4,7 @@ This project helps maintain webserver by increasing security and installing late
 # What will be installed? 
 * CentOS **7.6** with security improvements
 * NTP with chrony
-* OpenSSL version **1.1.0g**
+* OpenSSL version **1.1.1c**
 * Git version **2.16.3**
 * Apache HTTPD version **2.4.33** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
