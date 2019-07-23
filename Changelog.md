@@ -1,3 +1,8 @@
+1.6.2
+-----
+* Update OpenSSL to 1.1.1c 
+* Simply openssl role
+
 1.6.1
 -----
 * Simplify ntp role
