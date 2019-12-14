@@ -1,11 +1,11 @@
 # About
-This project helps maintain webserver by increasing security and installing latest versions of popular software. It works only on CentOS system 7+. 
+This project helps maintain webserver by increasing security and installing latest versions of popular software. It works only on CentOS system 7.x. 
 
 # What will be installed? 
-* CentOS **7.6** with security improvements
+* CentOS **7.7** with security improvements
 * NTP with chrony
 * OpenSSL version **1.1.1c**
-* Git version **2.16.3**
+* Git version **2.24.1**
 * Apache HTTPD version **2.4.33** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
 * AWS CLI command line tool in latest version
