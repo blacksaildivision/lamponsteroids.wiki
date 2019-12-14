@@ -1,3 +1,9 @@
+1.7.0
+-----
+* Simplify git role. Now it does not require custom build OpenSSL. `openssl-devel` is used instead
+* Update git to 2.24.1
+* Fix bug where OpenSSL was not installed properly
+
 1.6.2
 -----
 * Update OpenSSL to 1.1.1c 
