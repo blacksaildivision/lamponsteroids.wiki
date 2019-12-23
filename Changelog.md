@@ -1,3 +1,10 @@
+1.8.0
+-----
+* Update nginx to 1.17.6
+* Change how nginx is installed, now it's compiled with latest version of PCRE, Zlib, OpenSSL, Brotli libraries
+* Make configuration more easier, fix some defaults and 
+* Skip managing server {} blocks in favor of deployment playbooks/tasks from different role
+
 1.7.0
 -----
 * Simplify git role. Now it does not require custom build OpenSSL. `openssl-devel` is used instead
