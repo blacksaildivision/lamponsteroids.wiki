@@ -1,3 +1,13 @@
+1.9.0
+-----
+* Rewrite php role
+* Update PHP to 7.4.1
+* Skip managing php-fpm polls in favor of deployment playbooks/tasks from different role
+* Update nginx to 1.17.7
+* Add php-fpm integration to nginx
+* Add general.conf file with  basic definitions for general hosts
+* Fix some typos in nginx role
+
 1.8.0
 -----
 * Update nginx to 1.17.6
