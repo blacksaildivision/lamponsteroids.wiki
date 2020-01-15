@@ -1,3 +1,8 @@
+1.9.1
+-----
+* Compile PHP with zip extension
+* Compile PHP with freetype support
+
 1.9.0
 -----
 * Rewrite php role
