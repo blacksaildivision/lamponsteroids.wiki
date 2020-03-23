@@ -1,3 +1,26 @@
+2.0.0
+-----
+* Major change is update CentOS version. Now some roles support only CentOS8 and will **not** work on CentOS7
+* yum role has been removed in favor of new dnf role. 
+* Delta-rpm package is no longer installed since dnf handles delta-rpms on it's own
+* yum-cron has been changed to dnf-automatic
+* List of additional packages to install is now empty, compared to yum role
+* All variables prefix has changed from yum_* to dnf_*
+* Git updated to 2.25.2 version
+* git role now requires CentOS8
+* nginx updated to 1.17.9 
+* pcre version that is compiled with nginx updated to 8.44
+* openssl version that is compiled with nginx updated to 1.1.1e
+* nginx role now requires CentOS8
+* chrony role now requires CentOS8
+* OpenSSL updated to 1.1.1e
+* openssl role now requires CentOS8
+* PHP updated to 7.4.4
+* PHP is now compiled with libzip version shipped with CentOS8 instead of manual compilation
+* PHP is compiled with PEAR support
+* php role now requires CentOS8
+* Adding PHP executables to $PATH and creating systemctl entry is moved from `install.yml` to `shell.yml` file
+
 1.9.1
 -----
 * Compile PHP with zip extension
