@@ -1,5 +1,5 @@
 # About
-This project helps maintain webserver by increasing security and installing latest versions of popular software. It works only on CentOS system 7.x. 
+This project helps maintain webserver by increasing security and installing latest versions of popular software. It works only on CentOS system 8.x. 
 
 # What will be installed? 
 * CentOS **8.1** with security improvements
