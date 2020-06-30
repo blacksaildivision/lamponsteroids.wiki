@@ -1,3 +1,15 @@
+2.1.0
+-----
+* firewalld role added with basic firewall configuration oriented for security
+* Roles tested on CentOS 8.2.2004
+* Bug with incorrect gpgcheck fixed in DNF role
+* git updated to 2.27.0
+* nginx updated to 1.19.0 and compiled with OpenSSL 1.1.1g
+* OpenSSL updated to 1.1.1g
+* PHP updated to 7.4.7
+* Bug with failed install task for Zend Extension fixed
+* Some typos fixed
+
 2.0.0
 -----
 * Major change is update CentOS version. Now some roles support only CentOS8 and will **not** work on CentOS7
