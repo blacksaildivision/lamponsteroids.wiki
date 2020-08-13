@@ -1,3 +1,14 @@
+2.2.0
+-----
+* Update AWS CLI to version 2.0.28 
+* Add the possibility to allow traffic from selected IP addresses in firewalld role
+* Refactor MySQL role 
+* Update MySQL to 8.0.21
+* Change how MySQL configuration is working
+* Add SSL connection setup for MySQL
+* Change how MySQL tuner is installed, now it's cloned from git repository
+* Change how root password is set in MySQL role
+
 2.1.0
 -----
 * firewalld role added with basic firewall configuration oriented for security
