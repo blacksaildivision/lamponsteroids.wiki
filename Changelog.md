@@ -1,3 +1,14 @@
+2.3.0
+-----
+* Refactor Redis role
+* Update Redis to 6.0.6
+* Change how Redis is configured
+* Add TLS support to Redis
+* Handle kernel variables and THP in Redis role
+* Fix false failure in PHP role when Zend Extension doesn't have available upgrade
+* Fix bug in MySQL backup script when aws command couldn't be found
+* Add InnoDB configuration to MySQL defaults
+
 2.2.0
 -----
 * Update AWS CLI to version 2.0.28 
