@@ -10,9 +10,9 @@ This project helps maintain webserver by increasing security and installing late
 * PHP version **7.4.7** with OPcache, FPM, Redis and MongoDB support
 * AWS CLI **2.0.28**
 * MySQL community server version **8.0.21** with tuner script and backup system (possible integration with S3)
+* Redis in latest version **6.0.6**
 * Apache HTTPD version **2.4.33** with SSL and HTTP/2 support
 * NodeJs in latest version **8.3.0**
 * Datadog-agent in latest version
 * MongoDB in latest version **3.4.7** with backup system (possible integration with S3)
 * Let's encrypt in latest version
-* Redis in latest version **4.0.1**
