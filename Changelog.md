@@ -1,3 +1,18 @@
+2.4.0
+-----
+* Fixes a bug with duplicated values in the list of packages left to update in dnf role
+* Adds special local tag which allows skipping certain tasks in local environments without systemd, for instance in WSL
+* Update OpenSSL to 1.1.1i
+* Update Git to 2.30.1
+* Update nginx to 1.19.6
+* Update PHP to 8.0.2
+* Update composer to version 2
+* Update MySQL to 8.0.23
+* Update AWS CLI to 2.1.25
+* Update Redis to 6.0.10
+* Rewrite NodeJs role and update nodejs version to 15.9.0
+* Use new naming of repositories in the latest version of CentOS
+
 2.3.0
 -----
 * Refactor Redis role
