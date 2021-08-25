@@ -1,3 +1,15 @@
+2.5.0
+-----
+* Update OpenSSL to 1.1.1k
+* Update GIT to 2.33.0
+* Update nginx to 1.21.1 (included OpenSSL version to 1.1.1k and PCRE to 8.45)
+* Update PHP to 8.0.9
+* New option to add ports alongside the services to the internal zone
+* Update MySQL to 8.0.26
+* Update AWS CLI to 2.2.31
+* Update Redis to 6.2.5
+* Update NodeJS to 16.7.0
+
 2.4.0
 -----
 * Fixes a bug with duplicated values in the list of packages left to update in dnf role
