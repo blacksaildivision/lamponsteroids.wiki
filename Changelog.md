@@ -1,3 +1,21 @@
+2.6.0
+-----
+- Update AWS CLI to 2.4.7, task inclusion optimizations in the awscli role.
+- Update GIT to 2.34.1
+- Update MySQL to 8.0.27
+- Update nginx to 1.21.5
+- Change PCRE to PCRE2 in nginx
+- Use OpenSSL v3.* instead of v1.* in nginx
+- Remove insecure TLSv1 and TLSv1.1 protocols from nginx
+- Update node to 17.3.0
+- Update OpenSSL to 3.0.1
+- Update PHP to 8.0.14
+- Update Redis to 6.2.6
+- Change hardcoded paths in Redis to configurable paths
+- Change HTTP to HTTPS in download paths
+- Improvement of the sentence syntax and added links in the README file.
+- Redundant VERSIONS removed
+
 2.5.0
 -----
 * Update OpenSSL to 1.1.1k
