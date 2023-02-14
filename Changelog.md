@@ -1,3 +1,22 @@
+3.0.0
+-----
+- Change the testing platform from **CentOS 8** to **RockyLinux 9**.
+- Update AWS CLI to 2.9.21
+- Update git to 2.39.1
+- Update MySQL to 8.0.32
+- Update nginx to 1.23.3
+- Update nodejs to 19.6.0
+- Update PHP to 8.2.2
+- Update Redis to 7.0.8
+- Mark `centos`, `datadog`, `httpd`, `openssl` roles as deprecated. They will be removed in future releases.
+- Remove the `local` tag from all roles.
+- Move additional rules from `/etc/ssh/sshd_config` to a separate file in the ssh role.
+- Add the `.idea` directory to the .gitignore file.
+- Change the default password for Redis.
+- Fix MySQL, PHP, git, and nginx installation on RockyLinux.
+- Fix bug in PHP role when extensions were not properly updated. 
+- Update the README file about the project.
+
 2.6.0
 -----
 - Update AWS CLI to 2.4.7, task inclusion optimizations in the awscli role.
